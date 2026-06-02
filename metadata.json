@@ -1,0 +1,6 @@
+{
+  "name": "Lenskraft India",
+  "description": "Premium eyewear & sunglasses in India. Powered by instant AI Face Size Analyzer and 3D Virtual Try-On studio.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
